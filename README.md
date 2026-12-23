@@ -2,6 +2,10 @@
 
 Descobre o endereço de um CEP e o CEP de uma rua. O resultado aparece como em um envelope dos Correios.
 
+**[Buscar um CEP](https://lucas-buscacep.onrender.com)** · [Documentação da API](https://lucas-buscacep.onrender.com/api/docs)
+
+A hospedagem é gratuita: a primeira abertura pode levar cerca de 1 minuto.
+
 Começou como um programa de terminal para estudar consumo de APIs e JSON com Gson. Hoje é uma API com telas, sobre a mesma base.
 
 ![Endereço de um CEP](docs/envelope.png)
